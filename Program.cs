@@ -11,7 +11,7 @@ builder.Services.AddOptions<TomTomOptions>().BindConfiguration(TomTomOptions.Sec
 builder.Services.AddRefitGeneratedClient<IConnectivityApi>().ConfigureHttpClient(client =>
 {
     client.BaseAddress = new Uri("https://www.google.com");
-    client.Timeout = TimeSpan.FromSeconds(15);
+    client.Timeout = TimeSpan.FromSeconds(3);
 }).ConfigurePrimaryHttpMessageHandler(() => new SocketsHttpHandler
 {
     PooledConnectionLifetime = TimeSpan.FromMinutes(5)
