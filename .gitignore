@@ -1,0 +1,23 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.slnx.sqlite
+*.suo
+*.user
+*.rsuser
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.DotSettings.user
+
+# Local configuration and secrets
+appsettings.*.json
+!appsettings.json
+
+# OS-generated files
+Thumbs.db
+.DS_Store
