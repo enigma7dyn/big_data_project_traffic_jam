@@ -85,4 +85,4 @@ TrafficFetcherWorker/
 
 ## Git
 
-Репозиторий проекта: https://github.com/Flutter007/big_data_project_traffic_jam
+Репозиторий проекта: https://github.com/enigma7dyn/big_data_project_traffic_jam
