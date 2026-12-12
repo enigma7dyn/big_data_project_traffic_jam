@@ -40,15 +40,6 @@ TrafficData/
 
 ## Настройка
 
-Не храните ключ API в репозитории. Для локального запуска используйте .NET User Secrets:
-
-```powershell
-dotnet user-secrets init
-dotnet user-secrets set "TomTom:BaseUrl" "https://api.tomtom.com/"
-dotnet user-secrets set "TomTom:ApiVersion" "2"
-dotnet user-secrets set "TomTom:ApiKey" "ВАШ_API_KEY"
-```
-
 Затем запустите сервис:
 
 ```powershell
