@@ -1,7 +1,7 @@
 # Traffic Jam Data Collector
 
 `TrafficFetcherWorker` — фоновый сервис .NET для сбора данных о загруженности дорог TomTom Traffic API и сохранения результатов для анализа данных о пробках.
-
+Так же есть дополнение к этой проге: https://github.com/enigma7dyn/ndjson-importer
 ## Возможности
 
 - Проверяет доступность интернета перед каждой загрузкой.
